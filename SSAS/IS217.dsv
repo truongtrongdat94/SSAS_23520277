@@ -1,0 +1,267 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="8aa8e904-4479-4906-8621-d83b97e86292" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>IS217</ID>
+  <Name>IS217</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>IS217</DataSourceID>
+  <Schema>
+    <xs:schema id="IS217" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="IS217" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="b18cf08b-bbdf-40e9-a72f-d318c88158ab">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_Dim_ChronicCondition" msprop:DbTableName="Dim_ChronicCondition" msprop:FriendlyName="Dim_ChronicCondition" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="8b858e8c-cf49-4f34-9d1d-f880ff753053">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ChronicConditionKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="ChronicConditionKey" msprop:DbColumnName="ChronicConditionKey" msprop:design-time-name="2f8816f7-eaa7-49a6-84cd-67533288cb7a" type="xs:int" />
+                  <xs:element name="hypertension" msprop:FriendlyName="hypertension" msprop:DbColumnName="hypertension" msprop:design-time-name="814b200a-1ee9-4fd1-a7d3-e4f8208f0aad" type="xs:short" minOccurs="0" />
+                  <xs:element name="diabetes" msprop:FriendlyName="diabetes" msprop:DbColumnName="diabetes" msprop:design-time-name="9f333d83-8052-4986-91c3-383df0581006" type="xs:short" minOccurs="0" />
+                  <xs:element name="asthma" msprop:FriendlyName="asthma" msprop:DbColumnName="asthma" msprop:design-time-name="d5110ca0-bbc5-4753-a612-e81a495b015c" type="xs:short" minOccurs="0" />
+                  <xs:element name="copd" msprop:FriendlyName="copd" msprop:DbColumnName="copd" msprop:design-time-name="d918d912-d860-46ac-a077-923ef26622ec" type="xs:short" minOccurs="0" />
+                  <xs:element name="cardiovascular_disease" msprop:FriendlyName="cardiovascular_disease" msprop:DbColumnName="cardiovascular_disease" msprop:design-time-name="5e4bbae7-0496-402a-ab2d-fdd4402be158" type="xs:short" minOccurs="0" />
+                  <xs:element name="cancer_history" msprop:FriendlyName="cancer_history" msprop:DbColumnName="cancer_history" msprop:design-time-name="698179ca-e384-4701-ac96-56e33d32203a" type="xs:short" minOccurs="0" />
+                  <xs:element name="kidney_disease" msprop:FriendlyName="kidney_disease" msprop:DbColumnName="kidney_disease" msprop:design-time-name="0b36c444-0113-4fe0-9187-fc3e2c28e5ce" type="xs:short" minOccurs="0" />
+                  <xs:element name="liver_disease" msprop:FriendlyName="liver_disease" msprop:DbColumnName="liver_disease" msprop:design-time-name="bced57de-a91f-4280-bcfd-5d267921affb" type="xs:short" minOccurs="0" />
+                  <xs:element name="arthritis" msprop:FriendlyName="arthritis" msprop:DbColumnName="arthritis" msprop:design-time-name="e86c4506-240e-4388-a91b-a5f0d647216f" type="xs:short" minOccurs="0" />
+                  <xs:element name="mental_health" msprop:FriendlyName="mental_health" msprop:DbColumnName="mental_health" msprop:design-time-name="fff705fc-cd02-4753-bba3-ec24f6ce4ccf" type="xs:short" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_ClinicalMetrics" msprop:DbTableName="Dim_ClinicalMetrics" msprop:FriendlyName="Dim_ClinicalMetrics" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="ae76ab8a-c602-4688-be68-96447c8b9568">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ClinicalMetricsKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="ClinicalMetricsKey" msprop:DbColumnName="ClinicalMetricsKey" msprop:design-time-name="d116dd83-3f0f-440d-84f9-20546519841b" type="xs:int" />
+                  <xs:element name="systolic_bp_category" msprop:FriendlyName="systolic_bp_category" msprop:DbColumnName="systolic_bp_category" msprop:design-time-name="f225d5eb-9968-4698-a409-c5c43221467d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="8" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="diastolic_bp_category" msprop:FriendlyName="diastolic_bp_category" msprop:DbColumnName="diastolic_bp_category" msprop:design-time-name="9e02b0ec-823f-4a0d-83db-7c4233465910" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="7" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="hba1c_category" msprop:FriendlyName="hba1c_category" msprop:DbColumnName="hba1c_category" msprop:design-time-name="d5c49f09-ab82-496c-9634-f6600ff99d39" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="11" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ldl_category" msprop:FriendlyName="ldl_category" msprop:DbColumnName="ldl_category" msprop:design-time-name="78c954f3-87b5-4c65-b7ed-d24982c3c621" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="15" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="bim_category" msprop:FriendlyName="bim_category" msprop:DbColumnName="bim_category" msprop:design-time-name="3abf87e4-c7d2-4ad0-aab2-0742cc55e59e" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="11" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Person" msprop:DbTableName="Dim_Person" msprop:FriendlyName="Dim_Person" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="c438aabf-5ed5-4347-8af7-b5e3e0572142">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PersonKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="PersonKey" msprop:DbColumnName="PersonKey" msprop:design-time-name="7c2669c8-8658-4f35-869e-133cd73a963d" type="xs:int" />
+                  <xs:element name="person_id" msprop:FriendlyName="person_id" msprop:DbColumnName="person_id" msprop:design-time-name="8d6bb6a9-46eb-4559-bab7-7a0fd6989558" type="xs:int" minOccurs="0" />
+                  <xs:element name="age" msprop:FriendlyName="age" msprop:DbColumnName="age" msprop:design-time-name="b4d3278c-5323-41cc-ab70-8b7839605e46" type="xs:short" minOccurs="0" />
+                  <xs:element name="sex" msprop:FriendlyName="sex" msprop:DbColumnName="sex" msprop:design-time-name="50b682a8-6b88-4289-b7fa-b32e850715d6" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="6" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="region" msprop:FriendlyName="region" msprop:DbColumnName="region" msprop:design-time-name="867aabd7-acc2-4799-af87-b88205028f91" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="7" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="urban_rural" msprop:FriendlyName="urban_rural" msprop:DbColumnName="urban_rural" msprop:design-time-name="e8fd4337-2d01-4a3d-8cf0-2b02e71f7413" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="8" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="income" msprop:FriendlyName="income" msprop:DbColumnName="income" msprop:design-time-name="edb49055-d384-42af-a1ef-c78d76c7d6fb" type="xs:float" minOccurs="0" />
+                  <xs:element name="education" msprop:FriendlyName="education" msprop:DbColumnName="education" msprop:design-time-name="5927bb63-2e13-4b2c-b441-5f67f42404cd" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="12" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="marital_status" msprop:FriendlyName="marital_status" msprop:DbColumnName="marital_status" msprop:design-time-name="191c2d36-7740-46fc-91b5-532f5eeccd3e" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="8" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="employment_status" msprop:FriendlyName="employment_status" msprop:DbColumnName="employment_status" msprop:design-time-name="ff5db95e-7b2b-414b-921d-dba1203d5dba" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="13" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="household_size" msprop:FriendlyName="household_size" msprop:DbColumnName="household_size" msprop:design-time-name="125db7b4-f123-4023-8daa-e2c12db05ac4" type="xs:short" minOccurs="0" />
+                  <xs:element name="dependents" msprop:FriendlyName="dependents" msprop:DbColumnName="dependents" msprop:design-time-name="d7200ee6-a91d-4313-bc82-bef5116067e4" type="xs:short" minOccurs="0" />
+                  <xs:element name="smoker" msprop:FriendlyName="smoker" msprop:DbColumnName="smoker" msprop:design-time-name="0daa05e8-00dc-4b10-80a6-12cecb31ca20" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="7" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="alcohol_freq" msprop:FriendlyName="alcohol_freq" msprop:DbColumnName="alcohol_freq" msprop:design-time-name="c2c499d3-e032-4166-9216-63dd2572b982" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="age_group" msprop:FriendlyName="age_group" msprop:DbColumnName="age_group" msprop:design-time-name="e4308cb4-ff42-45e6-9f0a-50a82d151a64" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="5" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Plan" msprop:DbTableName="Dim_Plan" msprop:FriendlyName="Dim_Plan" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="af51f1a1-bc16-49a7-91b3-e379bb202c45">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PlanKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="PlanKey" msprop:DbColumnName="PlanKey" msprop:design-time-name="8bde5479-1c99-40a6-ab70-64d37c272957" type="xs:int" />
+                  <xs:element name="plan_type" msprop:FriendlyName="plan_type" msprop:DbColumnName="plan_type" msprop:design-time-name="4d1513a8-f43d-48d3-b3ee-d35840dfcf7b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="network_tier" msprop:FriendlyName="network_tier" msprop:DbColumnName="network_tier" msprop:design-time-name="7b185517-b2d6-47ae-9a52-9d51dac0f070" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="8" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="deductible" msprop:FriendlyName="deductible" msprop:DbColumnName="deductible" msprop:design-time-name="a65c5c86-d417-4ad9-90a4-1e2fee17e11f" type="xs:short" minOccurs="0" />
+                  <xs:element name="copay" msprop:FriendlyName="copay" msprop:DbColumnName="copay" msprop:design-time-name="3b8ccfee-ab8b-438c-9146-92a76f73fbb7" type="xs:short" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Fact_Table" msprop:DbTableName="Fact_Table" msprop:FriendlyName="Fact_Table" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="4b3d3c23-d50d-4bad-93b9-b44d1026b44a">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FactKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="FactKey" msprop:DbColumnName="FactKey" msprop:design-time-name="67d2a4d9-188e-4706-86f0-d1f0270d5435" type="xs:int" />
+                  <xs:element name="PersonKey" msprop:FriendlyName="PersonKey" msprop:DbColumnName="PersonKey" msprop:design-time-name="be48a27c-69c3-431a-ad21-f9c7dfc26d41" type="xs:int" minOccurs="0" />
+                  <xs:element name="ChronicConditionKey" msprop:FriendlyName="ChronicConditionKey" msprop:DbColumnName="ChronicConditionKey" msprop:design-time-name="2b8ba12e-8d56-4b96-94ee-19ada6ef6e3d" type="xs:int" minOccurs="0" />
+                  <xs:element name="ClinicalMetricsKey" msprop:FriendlyName="ClinicalMetricsKey" msprop:DbColumnName="ClinicalMetricsKey" msprop:design-time-name="d0854ecd-8be1-4f67-add5-ca6d9bcb10db" type="xs:int" minOccurs="0" />
+                  <xs:element name="PlanKey" msprop:FriendlyName="PlanKey" msprop:DbColumnName="PlanKey" msprop:design-time-name="98cbdfca-cced-4612-a7cc-0ff11c58c62d" type="xs:int" minOccurs="0" />
+                  <xs:element name="bmi" msprop:FriendlyName="bmi" msprop:DbColumnName="bmi" msprop:design-time-name="a9b007f6-3ce6-4912-b991-52614b5fa2b0" type="xs:float" minOccurs="0" />
+                  <xs:element name="risk_score" msprop:FriendlyName="risk_score" msprop:DbColumnName="risk_score" msprop:design-time-name="522d95a6-ea94-4bf6-82f7-30053a7ddb27" type="xs:float" minOccurs="0" />
+                  <xs:element name="annual_medical_cost" msprop:FriendlyName="annual_medical_cost" msprop:DbColumnName="annual_medical_cost" msprop:design-time-name="32b11b9b-3be3-4d68-950c-80c4d8e7e6e3" type="xs:float" minOccurs="0" />
+                  <xs:element name="annual_premium" msprop:FriendlyName="annual_premium" msprop:DbColumnName="annual_premium" msprop:design-time-name="3992acf0-51e3-48c1-a795-df7c33b93dbb" type="xs:float" minOccurs="0" />
+                  <xs:element name="monthly_premium" msprop:FriendlyName="monthly_premium" msprop:DbColumnName="monthly_premium" msprop:design-time-name="ebc7ebf2-7965-4586-abbe-6fe1ffb2db63" type="xs:float" minOccurs="0" />
+                  <xs:element name="claims_count" msprop:FriendlyName="claims_count" msprop:DbColumnName="claims_count" msprop:design-time-name="ce78ad5d-533d-4925-9077-5a9828524d9d" type="xs:short" minOccurs="0" />
+                  <xs:element name="avg_claim_amount" msprop:FriendlyName="avg_claim_amount" msprop:DbColumnName="avg_claim_amount" msprop:design-time-name="651cc646-cabf-45db-8bdc-0003b0a64b07" type="xs:float" minOccurs="0" />
+                  <xs:element name="total_claims_paid" msprop:FriendlyName="total_claims_paid" msprop:DbColumnName="total_claims_paid" msprop:design-time-name="dadb59a0-cc91-40e9-89a5-850ef82bf54b" type="xs:float" minOccurs="0" />
+                  <xs:element name="chronic_count" msprop:FriendlyName="chronic_count" msprop:DbColumnName="chronic_count" msprop:design-time-name="d0902c77-3656-4e21-9fca-0b8042b287b0" type="xs:short" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_ChronicCondition" />
+          <xs:field xpath="ChronicConditionKey" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_ClinicalMetrics_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_ClinicalMetrics" />
+          <xs:field xpath="ClinicalMetricsKey" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Person_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Person" />
+          <xs:field xpath="PersonKey" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Plan_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Plan" />
+          <xs:field xpath="PlanKey" />
+        </xs:unique>
+        <xs:unique name="dbo_Fact_Table_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Fact_Table" />
+          <xs:field xpath="FactKey" />
+        </xs:unique>
+        <xs:keyref name="fk_fact_plan" refer="dbo_Dim_Plan_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Table" />
+          <xs:field xpath="PlanKey" />
+        </xs:keyref>
+        <xs:keyref name="fk_fact_person" refer="dbo_Dim_Person_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Table" />
+          <xs:field xpath="PersonKey" />
+        </xs:keyref>
+        <xs:keyref name="fk_fact_clinicalmetrics" refer="dbo_Dim_ClinicalMetrics_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Table" />
+          <xs:field xpath="ClinicalMetricsKey" />
+        </xs:keyref>
+        <xs:keyref name="fk_fact_chroniccondition" refer="Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Table" />
+          <xs:field xpath="ChronicConditionKey" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <IS217 xmlns="" />
+  </Schema>
+</DataSourceView>

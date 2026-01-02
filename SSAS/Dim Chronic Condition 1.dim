@@ -1,0 +1,294 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="20266398-aeca-4738-971c-35cc3f647784" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Chronic Condition</ID>
+  <Name>Dim Chronic Condition</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-694" scrolltop="-4895" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="5583" y="14790" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_ChronicCondition" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="4154" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00003a10000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_ChronicCondition" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-694</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4895</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="89ca3588-3446-4349-91fd-042632697668">
+    <DataSourceViewID>IS217</DataSourceViewID>
+  </Source>
+  <UnknownMember>Hidden</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="896da312-028d-4451-aa03-46e119482378">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="c5c4fc35-fb3e-4806-b368-eac23b72272b">
+      <ID>Chronic Condition Key</ID>
+      <Name>Chronic Condition Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="4c2a790f-13af-4ee5-8bdf-8fe2fe97f811">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="afb3c03c-26ec-475a-8543-f04c9d472f63">
+            <TableID>dbo_Dim_ChronicCondition</TableID>
+            <ColumnID>ChronicConditionKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="f85082e1-d2db-42e7-9bdb-15311e58b718">
+          <AttributeID>Hypertension</AttributeID>
+          <Name>Hypertension</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="6ed0fce0-40ba-4ef3-919c-955ff9474d98">
+          <AttributeID>Diabetes</AttributeID>
+          <Name>Diabetes</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="365b39bf-b239-4f9a-a516-020973031ad2">
+          <AttributeID>Asthma</AttributeID>
+          <Name>Asthma</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ce35edc7-4afe-4994-893f-4f2313679bf9">
+          <AttributeID>Copd</AttributeID>
+          <Name>Copd</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="9795361b-0eb8-472b-81a3-fe585bc3d2fb">
+          <AttributeID>Cardiovascular Disease</AttributeID>
+          <Name>Cardiovascular Disease</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="80735e1f-65e1-4aee-bd02-f79c54839d5d">
+          <AttributeID>Cancer History</AttributeID>
+          <Name>Cancer History</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="7b3b7569-e8c6-4a5a-8917-3c8958dddcb2">
+          <AttributeID>Kidney Disease</AttributeID>
+          <Name>Kidney Disease</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="90595059-f773-439a-bfb5-2e1aab1703b2">
+          <AttributeID>Liver Disease</AttributeID>
+          <Name>Liver Disease</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ba49dbb5-c116-4ebb-a5e7-1856b5a6a58e">
+          <AttributeID>Arthritis</AttributeID>
+          <Name>Arthritis</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="eb6fed48-5af7-48be-a5b8-5c4453fd9c14">
+          <AttributeID>Mental Health</AttributeID>
+          <Name>Mental Health</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="25e652c2-ae90-480a-8832-0ba3da535369">
+      <ID>Hypertension</ID>
+      <Name>Hypertension</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e839d78d-3d50-4e0e-813c-f96b5dee496c">
+          <DataType>SmallInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9c94337a-fbd3-4a0e-9077-28fa160317a1">
+            <TableID>dbo_Dim_ChronicCondition</TableID>
+            <ColumnID>hypertension</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="36315857-382e-45fa-b023-cbdfc3f7844d">
+      <ID>Diabetes</ID>
+      <Name>Diabetes</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="bccfe986-08df-44bd-a19a-e092d096a7a5">
+          <DataType>SmallInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="21540862-d428-4606-9891-aff9426e3b2a">
+            <TableID>dbo_Dim_ChronicCondition</TableID>
+            <ColumnID>diabetes</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="aab578ce-a1dd-43b4-b9f3-7ef0073231c1">
+      <ID>Asthma</ID>
+      <Name>Asthma</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a592a7fc-636c-47b4-b832-017be841d366">
+          <DataType>SmallInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2387de4a-f75b-4d67-85a6-200946cacc49">
+            <TableID>dbo_Dim_ChronicCondition</TableID>
+            <ColumnID>asthma</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c483453b-ffaf-474a-9ee3-2b0777b83c36">
+      <ID>Copd</ID>
+      <Name>Copd</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="83d4a8b7-6dfd-44b3-91c4-c117d71c8045">
+          <DataType>SmallInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a7a8b16f-c3ab-41d3-86fe-3690af4a2d4e">
+            <TableID>dbo_Dim_ChronicCondition</TableID>
+            <ColumnID>copd</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="bcbfbfaa-e4cd-4e95-a4b3-f56131ec53fa">
+      <ID>Cardiovascular Disease</ID>
+      <Name>Cardiovascular Disease</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1eaeb989-0715-4802-8f7a-4177b54c06b5">
+          <DataType>SmallInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="db4755fe-f7ec-4941-ad11-d7b02d2c7b3a">
+            <TableID>dbo_Dim_ChronicCondition</TableID>
+            <ColumnID>cardiovascular_disease</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b2bde0c6-592e-4d5a-a7ce-ff033063d481">
+      <ID>Cancer History</ID>
+      <Name>Cancer History</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="53552fef-05a3-46c2-a4df-28615441fd67">
+          <DataType>SmallInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="870c1c62-69f4-4241-87ea-ea240deaaa9c">
+            <TableID>dbo_Dim_ChronicCondition</TableID>
+            <ColumnID>cancer_history</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f977447a-a167-48d7-8654-ea554d8622fd">
+      <ID>Kidney Disease</ID>
+      <Name>Kidney Disease</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="84cfa5f1-7193-4bf3-98ef-a28a2b382327">
+          <DataType>SmallInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f4c0b912-94cd-4946-a792-459531c3da64">
+            <TableID>dbo_Dim_ChronicCondition</TableID>
+            <ColumnID>kidney_disease</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b46eaa5d-3949-4873-bd57-e4ea72704e00">
+      <ID>Liver Disease</ID>
+      <Name>Liver Disease</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="eb328c88-9d2b-49e1-abd6-213f21150e9e">
+          <DataType>SmallInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c34035dd-26ca-4ba2-a910-8f79e24d4351">
+            <TableID>dbo_Dim_ChronicCondition</TableID>
+            <ColumnID>liver_disease</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="0642ae1b-3d56-4fc3-b883-01aaf7b480d5">
+      <ID>Arthritis</ID>
+      <Name>Arthritis</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0c886c85-5dbe-4102-ad40-fcb9f77a8f79">
+          <DataType>SmallInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e484f855-abcb-49dd-9ffd-a6cdf8dc2c11">
+            <TableID>dbo_Dim_ChronicCondition</TableID>
+            <ColumnID>arthritis</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="de094124-3cc7-4b17-ab7e-bcad4d2b6d8b">
+      <ID>Mental Health</ID>
+      <Name>Mental Health</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="b011bd0f-8b57-4be5-848a-10b729159bcc">
+          <DataType>SmallInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6e9e8912-19d9-47a1-aa41-365ca7f30553">
+            <TableID>dbo_Dim_ChronicCondition</TableID>
+            <ColumnID>mental_health</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

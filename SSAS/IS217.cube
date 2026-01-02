@@ -1,0 +1,565 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="cb410261-3d5e-4fd6-a50e-2614aa8cfc4e" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>IS217_test</ID>
+  <Name>IS217_test</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="20" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="1291" scrolltop="1929" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="98" x="13547" y="14790" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Plan" left="20" top="8325" logicalid="10" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="3149" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00004d0c0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Plan" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_ChronicCondition" left="11683" top="7400" logicalid="11" controlid="2" masterid="0" hint1="0" hint2="0" width="4154" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00003a10000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_ChronicCondition" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_ClinicalMetrics" left="5381" top="14800" logicalid="12" controlid="3" masterid="0" hint1="0" hint2="0" width="3942" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000660f0000f40d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_ClinicalMetrics" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Person" left="5552" top="0" logicalid="13" controlid="4" masterid="0" hint1="0" hint2="0" width="3598" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00000e0e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Person" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fact_Table" left="5447" top="7562" logicalid="14" controlid="5" masterid="0" hint1="0" hint2="0" width="3863" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000170f000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Fact_Table" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2720" top="9500" logicalid="15" controlid="6" masterid="0" hint1="0" hint2="0" width="3027" height="862" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[fk_fact_plan]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="5" sourceattachpoint="15" destattachpoint="22" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3020" y="9899" />
+              <point x="4220" y="9899" />
+              <point x="4220" y="10062" />
+              <point x="5447" y="10062" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9010" top="7301" logicalid="16" controlid="7" masterid="0" hint1="0" hint2="0" width="2973" height="861" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[fk_fact_chroniccondition]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="5" sourceattachpoint="14" destattachpoint="15" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11683" y="7700" />
+              <point x="10497" y="7700" />
+              <point x="10497" y="7862" />
+              <point x="9310" y="7862" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6953" top="12262" logicalid="17" controlid="8" masterid="0" hint1="0" hint2="0" width="799" height="3038" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[fk_fact_clinicalmetrics]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="5" sourceattachpoint="6" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7352" y="14800" />
+              <point x="7352" y="13600" />
+              <point x="7378" y="13600" />
+              <point x="7378" y="12562" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5302" top="4501" logicalid="18" controlid="9" masterid="0" hint1="0" hint2="0" width="799" height="3361" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[fk_fact_person]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="5" sourceattachpoint="1" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="5701" y="5000" />
+              <point x="5701" y="6281" />
+              <point x="5728" y="6281" />
+              <point x="5728" y="7562" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>1291</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>1929</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>98</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="7763efba-e653-4455-8663-b4aeb64c2fd6">
+      <ID>Dim Chronic Condition</ID>
+      <Name>Dim Chronic Condition</Name>
+      <DimensionID>Dim Chronic Condition</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="6cbd3be4-a62a-461f-8e0c-fb319178549d">
+          <AttributeID>Chronic Condition Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0aaebdd2-2a07-4a1c-b3ab-7f2f1e105342">
+          <AttributeID>Hypertension</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0671c697-ef58-4da1-9ba5-be79c3b09b9d">
+          <AttributeID>Diabetes</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e1135d9d-53fc-444e-a290-ccd6845efffd">
+          <AttributeID>Asthma</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="580e25d4-4813-41d1-b7f4-55dc60f49bd5">
+          <AttributeID>Copd</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e3e987a6-3ec4-4218-92fd-131729f15f03">
+          <AttributeID>Cardiovascular Disease</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="956cd39c-8166-4bde-a782-31a50c16de42">
+          <AttributeID>Cancer History</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="dd188b3c-840f-4600-bae8-8d5db5d0344a">
+          <AttributeID>Kidney Disease</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8dabb77f-6b28-4811-8ae6-bb828a67e2ee">
+          <AttributeID>Liver Disease</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0a0ce877-b3da-40f8-a3bd-152fead3ac88">
+          <AttributeID>Arthritis</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8775ac20-5729-4141-8be6-8955f0a1e7e3">
+          <AttributeID>Mental Health</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="60751401-be3d-40de-b2a0-099ceab90ff2">
+      <ID>Dim Clinical Metrics</ID>
+      <Name>Dim Clinical Metrics</Name>
+      <DimensionID>Dim Clinical Metrics</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="f30bb6b2-2876-4972-bf33-96a1dbaa8807">
+          <AttributeID>Clinical Metrics Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="00a2a732-0c62-4385-bc21-fd4b4e3305c6">
+          <AttributeID>Systolic Bp Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ae584940-b26e-41e1-9d24-2e490c696c21">
+          <AttributeID>Diastolic Bp Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ff8161a3-5778-421a-abc0-fb77e4c60fbd">
+          <AttributeID>Hba1c Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4597c3db-991c-41c7-ad42-f60508bafaba">
+          <AttributeID>Ldl Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1d55cba8-ef4b-473f-bae8-406c25b0e924">
+          <AttributeID>Bim Category</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="49849a65-c5c4-4b10-9e55-cd9e7e3693ce">
+      <ID>Dim Person</ID>
+      <Name>Dim Person</Name>
+      <DimensionID>Dim Person</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="1d2b9a0a-8069-428a-83f6-d43aff0a6bf3">
+          <AttributeID>Person Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1726b332-d899-40c2-b781-137794695285">
+          <AttributeID>Age</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4e275d7c-4e98-4939-b78b-f6f1265f8cc0">
+          <AttributeID>Sex</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d4d66167-3390-4a24-ace2-bfacf797bef4">
+          <AttributeID>Region</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="20ae0800-ea20-4514-b6a2-584cf3bef3e0">
+          <AttributeID>Urban Rural</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8d6c692f-f8f3-4304-a694-04759ee9e14d">
+          <AttributeID>Income</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="521a29a4-3685-49c4-914c-e31b3b72938b">
+          <AttributeID>Education</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6fc33500-7a3f-4522-99be-6ab817571f5f">
+          <AttributeID>Marital Status</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9148f378-2832-46d6-aa02-596849f28aea">
+          <AttributeID>Employment Status</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0274238c-5f83-43e6-a9ae-ab34fa65ee3f">
+          <AttributeID>Household Size</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="50d47e0f-c91a-44a0-b581-e332a09b413c">
+          <AttributeID>Dependents</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3011e0ae-5ed0-4c7f-b311-c634ee8597e1">
+          <AttributeID>Smoker</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="095b435b-682c-426c-af40-a7f54fff0805">
+          <AttributeID>Alcohol Freq</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="945d0590-8abc-4c96-952e-3a5c3b8b31b6">
+          <AttributeID>Age Group</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="0e55dd45-2439-45e9-b02e-469da71be2a3">
+      <ID>Dim Plan</ID>
+      <Name>Dim Plan</Name>
+      <DimensionID>Dim Plan</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="381dd815-10a6-4102-9612-351bd366ed9a">
+          <AttributeID>Plan Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9a217b45-c6f1-443c-a661-455906b99da0">
+          <AttributeID>Plan Type</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="cf4cc245-a145-4200-a8d9-e9fcb526e77f">
+          <AttributeID>Network Tier</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1a0bbb64-7b54-4076-959b-0c3eb6f9f308">
+          <AttributeID>Deductible</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c893babd-6465-4cff-8f4d-766dda262fca">
+          <AttributeID>Copay</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="c71290a9-0391-4368-ab22-9d45ced699fc">
+      <ID>Fact Table</ID>
+      <Name>Fact Table</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="772a8475-f957-4915-b335-236a33282f72">
+          <ID>Bmi</ID>
+          <Name>Bmi</Name>
+          <Source dwd:design-time-name="11dae3a7-ba10-43f1-9c24-522a944b5728">
+            <DataType>Single</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="cb5adebf-0cbf-4b10-9965-754256c5b1ce">
+              <TableID>dbo_Fact_Table</TableID>
+              <ColumnID>bmi</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="3c224a43-26ba-4ec9-953d-090650c15a4f">
+          <ID>Risk Score</ID>
+          <Name>Risk Score</Name>
+          <Source dwd:design-time-name="e1eff01c-9804-44a8-b8ac-15665c87f60d">
+            <DataType>Single</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="afd6f5aa-32b3-404f-95e9-d70e7752c337">
+              <TableID>dbo_Fact_Table</TableID>
+              <ColumnID>risk_score</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="cdd4a40e-a715-4ce9-85a3-7d7c2c6bb290">
+          <ID>Annual Medical Cost</ID>
+          <Name>Annual Medical Cost</Name>
+          <Source dwd:design-time-name="0ba953e7-f390-4aa8-b836-e86d88ced092">
+            <DataType>Single</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="fb5ba675-a31a-4390-928d-2b4f11f0a20e">
+              <TableID>dbo_Fact_Table</TableID>
+              <ColumnID>annual_medical_cost</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="d14810ef-3e3f-456c-a2a1-69d0e1fcd4e1">
+          <ID>Annual Premium</ID>
+          <Name>Annual Premium</Name>
+          <Source dwd:design-time-name="d3d1cab2-2633-42d5-af51-dbf04b0157ff">
+            <DataType>Single</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="aa8024f2-9946-4570-953c-5648f4409e86">
+              <TableID>dbo_Fact_Table</TableID>
+              <ColumnID>annual_premium</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="ab63fa75-9c89-4ba8-b2c7-95a0003a37ee">
+          <ID>Monthly Premium</ID>
+          <Name>Monthly Premium</Name>
+          <Source dwd:design-time-name="67b3201a-a2e7-4e79-bb69-8bf8a057daee">
+            <DataType>Single</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d0c828b4-b98b-46a6-bacc-d20acfef0628">
+              <TableID>dbo_Fact_Table</TableID>
+              <ColumnID>monthly_premium</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5051661a-526e-4b47-8274-9980eb4ec982">
+          <ID>Claims Count</ID>
+          <Name>Claims Count</Name>
+          <Source dwd:design-time-name="5afad710-6bca-498a-bcd0-64100e2af063">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="da6eff6a-8b4c-42be-8968-a13e655153a0">
+              <TableID>dbo_Fact_Table</TableID>
+              <ColumnID>claims_count</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5c43b34a-16f7-4919-8484-9986b27972bc">
+          <ID>Avg Claim Amount</ID>
+          <Name>Avg Claim Amount</Name>
+          <Source dwd:design-time-name="1480a436-b28c-45ba-a333-f751327274b3">
+            <DataType>Single</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9de5d362-7672-4b46-b342-3e4fc9407c8b">
+              <TableID>dbo_Fact_Table</TableID>
+              <ColumnID>avg_claim_amount</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="65675887-a9a9-4847-92e8-ff454dfd18cd">
+          <ID>Total Claims Paid</ID>
+          <Name>Total Claims Paid</Name>
+          <Source dwd:design-time-name="ebb1d16a-1d42-4f07-ac83-a966b07614ba">
+            <DataType>Single</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ae61aa9d-e180-4150-b479-8b43bd46f1c3">
+              <TableID>dbo_Fact_Table</TableID>
+              <ColumnID>total_claims_paid</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="e30adce0-67d6-4fae-9e27-206a919c0b9a">
+          <ID>Chronic Count</ID>
+          <Name>Chronic Count</Name>
+          <Source dwd:design-time-name="fde0596b-1c25-4cc6-bd3d-ee5a48001d1f">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="568614be-6bc7-4925-b675-2ab39d6b62ef">
+              <TableID>dbo_Fact_Table</TableID>
+              <ColumnID>chronic_count</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1cd63084-1bfc-4029-8930-57dd7e807ae3">
+          <ID>Fact Table Count</ID>
+          <Name>Fact Table Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="a945fdd2-15be-42dc-b178-c1343d75491f">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="2c896993-a03c-47f3-8ed1-344fb982aa3e">
+              <TableID>dbo_Fact_Table</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="da9f2046-92ca-4bcb-bead-e05b8115a6be">
+          <CubeDimensionID>Dim Chronic Condition</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="eae1d624-4d59-48bd-a512-1db81db0e809">
+              <AttributeID>Chronic Condition Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="8b7e4f83-af3d-4274-b35d-b137ad668afd">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="aaddc8df-04b4-4e67-846b-dcd57e3c96eb">
+                    <TableID>dbo_Fact_Table</TableID>
+                    <ColumnID>ChronicConditionKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7bf8654d-1278-449c-90a6-8bca711300e1">
+          <CubeDimensionID>Dim Clinical Metrics</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="938ebe19-eadc-4fc6-81a4-8376fdcd27e7">
+              <AttributeID>Clinical Metrics Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="a8576e18-9784-4284-8247-f658b08fc108">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c06518a9-207e-4f6a-8cc8-66f10845aadf">
+                    <TableID>dbo_Fact_Table</TableID>
+                    <ColumnID>ClinicalMetricsKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="1a8ba6fb-6789-4ac9-a6f2-65b811c79e78">
+          <CubeDimensionID>Dim Person</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="56fe82eb-da2e-4055-85c7-9d16b2ccf5e3">
+              <AttributeID>Person Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="3bcc7c2f-be0a-4df9-a156-d2c54c4b0b20">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="7b584854-1f00-4df9-91f8-2284a2cf74cd">
+                    <TableID>dbo_Fact_Table</TableID>
+                    <ColumnID>PersonKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="fa0a76f8-670a-4d76-bb48-4e7f31b9a571">
+          <CubeDimensionID>Dim Plan</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="b375508f-e4cf-402b-ad0b-9b339549b58e">
+              <AttributeID>Plan Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="29c778b0-304a-45e4-b0a4-008442b31422">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1bbd7b03-1e19-42c3-9ddf-cd2ee0e76f7f">
+                    <TableID>dbo_Fact_Table</TableID>
+                    <ColumnID>PlanKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="7b10a8fe-36d7-47cf-a3bf-5fd879395891">
+    <DataSourceViewID>IS217</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="239deb87-3f4c-440f-821d-789cd60fd326">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE; 
+CREATE MEMBER CURRENTCUBE.[Measures].[Average Risk Score]
+ AS [Measures].[Risk Score] / [Measures].[Fact Table Count], 
+FORMAT_STRING = "Standard", 
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Fact Table'  ; 
+CREATE MEMBER CURRENTCUBE.[Measures].[Average BMI]
+ AS [Measures].[BMI] / [Measures].[Fact Table Count], 
+VISIBLE = 1  ; </Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+</Cube>
